@@ -1,3 +1,5 @@
+http://gestioneducativa.us-east-2.elasticbeanstalk.com/
+
 https://gestioneducativa.azurewebsites.net/
 
 https://gestioneducativa.azurewebsites.net/LoginModerador.jsp
