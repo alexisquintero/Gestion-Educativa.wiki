@@ -1,8 +1,8 @@
 http://gestioneducativa.us-east-2.elasticbeanstalk.com/
 
-https://gestioneducativa.azurewebsites.net/
+<s>https://gestioneducativa.azurewebsites.net/</s>
 
-https://gestioneducativa.azurewebsites.net/LoginModerador.jsp
+<s>https://gestioneducativa.azurewebsites.net/LoginModerador.jsp</s>
 
 [Diagrama de clases](https://drive.google.com/open?id=1prGnFFUmJ7RCSC3hENCVGaJ-jBV4pxuD)
 
