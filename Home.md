@@ -1,4 +1,4 @@
-http://gestioneducativa.us-east-2.elasticbeanstalk.com/
+<s>http://gestioneducativa.us-east-2.elasticbeanstalk.com/</s>
 
 <s>https://gestioneducativa.azurewebsites.net/</s>
 
